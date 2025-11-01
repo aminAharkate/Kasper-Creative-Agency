@@ -2,6 +2,8 @@
 
 A modern, responsive website for a creative digital agency built with HTML and CSS.
 
+![alt text](<Screenshot 2025-11-01 094313.png>)
+
 ## Features
 
 - Fully responsive design for all devices
