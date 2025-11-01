@@ -1,0 +1,791 @@
+/* start global roles */
+:root {
+    --main-color : #19c8fa;
+    /* --second-color : #0c567171; */
+    --second-color : #19c9fa8d;
+    --section-padding : 60px;
+}
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html {
+    scroll-behavior: smooth;
+   
+}
+body {
+ font-family: open sans;
+}
+.container {
+    padding-left: 15px;
+    padding-right: 10px;
+    margin-left: auto;
+    margin-right: auto;
+}
+@media (min-width: 768px){
+    .container {
+        width: 750px;
+    }
+}
+@media (min-width: 992px){
+    .container {
+        width: 970px;
+    }
+}
+@media (min-width: 1200px){
+    .container {
+        width: 1170px;
+    }
+}
+ul {
+    list-style: none;
+}
+/* end global roles */
+/* start combonents */
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+    font-size: 40px;
+    /* margin: 0 0 70px; */
+
+}
+.section-title::before {
+    content: "";
+    position: absolute;
+    left: 44%;
+    bottom: -21px;
+    background-color: black;
+    height: 2px;
+    width: 120px;
+}
+.section-title::after {
+    content: "";
+    position: absolute;
+    left: 49%;
+    bottom: -29px;
+    background-color: white;
+    height: 14px;
+    width: 13px;
+    border-radius: 50%;
+    border: 2px solid black;
+}
+.section-title + p{
+    text-align: center;
+    margin: 0 295px 100px;
+    color: #777;
+    line-height: 1.8;
+
+
+}
+@media (max-width: 768px) {
+    .section-title::before {
+        left: 33%;
+    }
+    .section-title::after {
+        left: 47%;
+    
+    }
+    .section-title + p{
+    
+    margin: 10px;   
+
+    }
+    
+}
+/* end combonents */
+/* start header */
+header {
+    /* header padding: ; no apapa it is just giving the a block property*/
+    position: absolute;
+    /* left: 0px; */
+    width: 100%;
+    z-index: 10;
+}
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 97px;
+    position: relative;
+
+}
+header .container::before {
+    content: "";
+    height: 1px;
+    position: absolute;
+    background-color: #777;
+    left: 15px;
+    bottom: 0;
+    width: calc(100% - 30px);
+
+}
+header .container .logo{
+    
+}
+header .container .logo img{
+    height: 40px;
+}
+header nav {
+    display: flex;
+    flex: 1;
+    justify-content: flex-end;
+    align-items: center;
+}
+header nav .header-icon-menu {
+    color: white;
+    font-size: 30px;
+}
+header nav ul{
+    display: flex;
+
+}
+header nav ul li{
+    
+}
+header nav ul li a{
+    color: #ffffff;
+    text-decoration: none;
+    padding: 40px 10px;
+    display: block;
+}
+header nav ul li a.active,
+header nav ul li a:hover{
+border-bottom: 1px solid var(--main-color);
+position: relative;
+color: var(--main-color);
+}
+header nav .form{
+    position: relative;
+    /* width: 50px; */
+    border-left: 3px white solid;
+    margin-left: 20px;
+}
+header nav .form i{
+    font-size: 24px;
+    color: white;
+    padding-left: 20px;
+}
+@media (min-width: 768px) {
+
+    header nav .header-icon-menu {
+      display: none;
+    }
+}
+@media (max-width: 768px) {
+
+    header nav ul{
+        display: none;
+    
+    }
+    header nav ul li a{
+        padding: 20px 5px;
+    }
+
+    
+}
+header nav .header-icon-menu:hover + ul{
+    display: flex;
+    position: absolute;
+    top: 100%;
+    flex-direction: column;
+    left: 0;
+    width: 100%;
+    background-color: #0e121aa2;
+    padding: -10px;
+
+}
+/* end header */
+/* start landing */
+.landingPage  {
+    height: 100vh;
+    background-image: url(../images/landing.jpg);
+    background-size: cover;
+}
+.landingPage  .filter{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0 0 0 / 50%);
+}
+.landingPage .text {
+    position: absolute;
+    top: 50%;
+    transform: translatey(-50%);
+    color: #ffffff;
+    padding: 50px;
+    width: 50%;
+    justify-content: flex-end;
+    background-color: var(--second-color);
+    padding-left: 151px;
+
+}
+.landingPage h2{
+    margin: 0 0 20px;
+    font-size: 32px;
+    line-height: 1.4;
+}
+.landingPage p{
+    line-height: 1.8;
+
+}
+@media (max-width :768px)
+{
+    .landingPage .text{
+        width: 100%;
+        padding: 50px;
+    }
+}
+.landingPage ul{
+    display: flex;
+        position: absolute;
+        left: 50%;
+        bottom: 0%;
+        transform: translatex(-50%);
+        margin-bottom: 20px;
+
+}
+.landingPage li {
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    margin: 10px;
+    border: white solid 1px;
+}
+.landingPage ul .active{
+    background-color: var(--main-color);
+}
+.landingPage i{
+    position: absolute;
+    font-size: 40px;
+    top: 50%;
+    color: #dddddd;
+}
+.landingPage .right-row{
+   right: 0;
+}
+
+/* end landing */
+/* start services */
+.services {
+    padding-top: var(--section-padding);
+    padding-bottom: var(--section-padding);
+}
+.services .services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(500px,1fr));
+    gap: 45px;
+}
+
+.services .services-container .card{
+        display: flex;
+} 
+
+ @media (max-width: 767px) {
+    .services .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .services .services-container .card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .services .services-container .card i {
+        font-size: 50px;
+        margin: 0 auto 20px;
+    }
+
+    .services .services-container .card .text {
+        padding: 0 15px;
+    }
+}
+
+.services .services-container .card i{
+    font-size: 60px;
+    /* margin-right: 50px; */
+     margin: 0 auto 29px;
+}
+
+.services .text h2{
+    margin-bottom: 30px;
+    font-size: 20px;
+    color: var(--main-color);
+}
+.services .services-container .card .text p{
+    color: #777;
+    line-height: 1.8;
+    font-size: 16px;
+}
+/* end services */
+/* start underServices */
+.udnerServices {
+    position: relative;
+    color: #ffffff;
+    padding: var(--section-padding) 0;
+    background-image: url(../images/design-features.jpg);
+    display: flex;
+    align-items: center;
+    height: 600px;
+    overflow: hidden;
+
+
+
+}
+@media (max-width: 768px) {
+    .udnerServices  {
+        flex-direction: column;
+    }
+}
+.udnerServices::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0 0 0 / 60%);
+}
+.udnerServices .image, 
+.udnerServices .text{
+  position: relative;
+  z-index: 2;
+  flex: 1;
+}
+.udnerServices .image
+{
+    text-align: center;
+    position: relative;
+    top: 35%;
+}
+
+.udnerServices .text {
+    padding:  50px;
+    background-color: var(--second-color);
+    
+}
+.udnerServices .text h2{
+    margin-bottom: 30px;
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: normal;
+
+
+}
+.udnerServices .text ul{
+   
+    position: relative;
+}
+.udnerServices .text ul li{
+   padding: 15px 0;
+
+}
+.udnerServices .text ul li::before{
+    font-family: 'Font Awesome 5 Free';
+    content: "\f390";
+    font-weight: 900;
+    color: var(--main-color);
+    margin-right: 20px;
+
+}
+/* end underServices */
+/*start portfolio */
+.portfolio {
+    padding: var(--section-padding) 0;
+} 
+.portfolio ul{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+} 
+.portfolio ul li{
+    padding: 10px 20px;
+
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.portfolio ul li.active{
+    background-color: var(--main-color);
+}
+.portfolio-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(300px,1fr));
+    /* gap: 20px; */
+    
+}
+.portfolio-container .card{
+    overflow: hidden;
+     position: relative;
+
+}
+.portfolio-container .card:hover img{
+    width: 100%;
+    transform: rotate(3deg) scale(1.1);
+}
+.portfolio-container .card:hover .text{
+    transform: scale(1.1);
+    bottom: 0;
+
+}
+@media (min-width: 992px) {
+    .portfolio-container {
+        grid-template-columns: repeat(4,1fr);
+    }
+} 
+
+.portfolio-container .card img{
+      max-width: 100%;
+      transition: 0.3s;
+
+}
+.portfolio-container .card .text {
+    line-height: 1.8;
+
+    padding: 10px 30px;
+    position: absolute;
+    left: 0;
+    background-color: white;
+    width: 100%;
+    transition: 0.3s;
+    bottom: -100%;
+
+     
+
+}
+.portfolio-container .card .text h3{
+    font-weight: normal;
+}
+.portfolio-container .card .text p{
+    color: var(--main-color);
+}
+.portfolio button{
+    margin: 20px auto;
+    display: block;
+    padding: 10px 20px;
+    background-color: var(--main-color);
+    color : white;
+    border: none;
+    cursor: pointer;
+
+}
+/*end portfolio */ 
+/* start videoSection */
+.VedioSection  {
+    position: relative;
+}
+.VedioSection  video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+.VedioSection::before  {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color:rgb(0 0 0 / 50%);
+
+}
+.VedioSection .text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: white;
+    text-align: center;
+    background-color: var(--second-color);
+    z-index: 10;
+    width: 100%;
+    padding: 50px;
+}
+.VedioSection .text h2{
+    text-transform: uppercase;
+    margin: 0 0 30px;
+    font-weight: normal;
+}
+.VedioSection .text p{
+    margin: 0 0 30px;
+}
+.VedioSection .text button{
+    padding: 10px 20px;
+    background-color: black;
+    text-transform: uppercase;
+    color : white;
+    border: none;
+    cursor: pointer;
+
+}
+/* end videoSection */
+/* start about  */
+.about {
+    padding-top: var(--section-padding);
+    /* height: 600px; */
+}
+.about .container {
+
+    overflow: hidden;
+}
+.about .container .image{
+    margin-top:-10% ;
+
+}
+.about .container .image img{
+position: relative;
+    bottom: -130px;
+    left: 50%;
+    transform: translateX(-51%);
+}
+@media (max-width: 768px) {
+
+        .about .container .image img{
+        width: 100%;
+        bottom: -58px;
+}
+}
+/* end about  */
+/* start statics */
+/* start statics */
+.statics {
+    position: relative;
+    background-image: url(../images/stats.png);
+    padding: var(--section-padding) 0;
+}
+.statics::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0 0 0 / 70%);
+}
+.statics  .container{
+    display: flex;
+    align-items: center;
+    background-color: var(--second-color);
+    position: relative;
+    z-index: 2;
+}
+.statics  .container .box{
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+    color: white;
+
+}
+.statics  .container .box{
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+
+}
+.statics  .container .box i{
+    margin:  0 70px 30px;
+    border-radius: 50%;
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+    height: fit-content;
+    width: fit-content;
+}
+.statics  .container .box h2{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+@media (max-width: 768px) {
+    .statics  .container {
+        flex-direction: column;
+    }
+    .statics  .container .box {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+}
+/* end statics */
+/* start skills-section */
+.skills-section {
+    padding: var(--section-padding) 0;
+}
+.skills-section .skills-content {
+    display: inline-flex;
+    justify-content: space-between;
+
+}
+@media (max-width: 922px) {
+    .skills-section .skills-content {
+        flex-direction: column;
+    }
+}
+.skills-section .up-skills {
+    display: flex; 
+    flex-direction: column;
+    
+
+}
+
+.skills-section .up-skills .text {
+    text-align: center;
+    margin-bottom: 30px;
+
+}
+.skills-section .up-skills .text h3{
+    text-transform: uppercase;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+.skills-section .up-skills .text p{
+    text-align: center;
+    margin-bottom: 30px;
+    color:#777;
+    line-height: 1.8;
+
+}
+.skills-section .up-skills .comment{
+    width: 500px;
+    display: flex;
+    margin-bottom: 15px;
+
+}
+@media (max-width: 768px) {
+    .skills-section .up-skills .comment{
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+
+    }
+    .skills-section .up-skills .comment .text p{
+        padding: 10px;
+    }
+    .skills-section .up-skills .comment .text span{
+        padding: 10px;
+    }
+}
+.skills-section .up-skills .comment .image{
+    width: 200px;
+        
+}
+.skills-section .up-skills .comment .image img{
+    max-width: 100%;
+    background-size: cover;
+    border-radius: 50%;
+
+}
+.skills-section .up-skills .comment .text p{
+    color: black;
+
+}
+.skills-section .up-skills .comment .text span{
+
+    color: #777;
+    text-align: end;
+    display: block;
+    padding-right: 15px;
+    padding-bottom: 15px;
+
+    border-bottom: 1px solid #ddd;
+    
+}
+.skills-section .up-skills ul{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    padding: 10px 20px;
+
+}
+.skills-section .up-skills ul li{
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    margin-left: 10px;
+    border: 1px solid #777;
+
+}
+.skills-section .up-skills ul li.active{
+    background-color: var(--main-color);
+}
+.skills-section .skills{
+    display: flex;
+    flex-direction: column;
+
+}
+.skills-section .skills .text{
+
+    text-align: center;
+    margin-bottom: 30px;
+}
+.skills-section .skills .text h3{
+
+            text-transform: uppercase;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+.skills-section .skills .text p{
+        text-align: center;
+    margin-bottom: 30px;
+    color: #777;
+    line-height: 1.8;
+}
+
+.skills-section .skills-content .skiil{
+    margin-bottom: 15px;
+
+}   
+.skills-section .skills-content .skiil label{
+    margin-bottom: 15px;
+
+}  
+.skills-section .skills-content .skiil > div{
+    background-color: #ddd;
+    height: 25px;
+    border-radius: 5px;
+
+}
+.skills-section .skills-content .skiil > div .progras{
+    background-color: var(--main-color);
+    height: 100%;
+    position: relative;
+}
+.skills-section .skills-content .skiil > div .progras{
+    background-color: var(--main-color);
+    height: 100%;
+    position: relative;
+}
+.skills-section .skills-content .skiil > div .progras::after{
+    content: attr(data-width);
+    position: absolute;
+    right: -18px;
+    top: -100%;
+    transform: translatey(-50%);
+    color: white;
+    font-size: 14px;
+    background: black;
+    padding: 5px;
+}
+.skills-section .skills-content .skiil > div .progras::before{
+    content: '';
+    position: absolute;
+    right: -9px;
+    top: -49%;
+    border-width: 10px;
+    border-color: black transparent transparent transparent;
+    border-style: solid;
+}
+.skills-section .skills-content .skiil label{
+    margin-bottom: 10px;
+    display: block;
+}
+/* end skills-section */
+
+
